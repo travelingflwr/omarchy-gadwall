@@ -11,7 +11,7 @@ which does the counting. Then:
 
     omarchy plugin add https://github.com/travelingflwr/omarchy-gadwall.git --enable
 
-It goes on the right of the bar; `--section` puts it somewhere else. Later:
+It asks where in the bar to put it; the right is suggested. Later:
 
     omarchy plugin update travelingflwr.gadwall
     omarchy plugin remove travelingflwr.gadwall
